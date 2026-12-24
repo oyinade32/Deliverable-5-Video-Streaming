@@ -1,0 +1,10 @@
+# Python generated files
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# macOS system files
+.DS_Store
